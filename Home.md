@@ -1,4 +1,5 @@
 # 事前課題
+解答例 https://github.com/pg2017educator/pg_ex01
 
 ### 課題1
 * 画面に1～100までの数字を表示してください。
